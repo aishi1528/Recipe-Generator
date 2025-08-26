@@ -1,0 +1,134 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fef6e4;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.app {
+  width: 750px;
+  max-width: 95%;
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+h1 {
+  color: #ff6f3c;
+  margin-bottom: 20px;
+}
+
+.search-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 10px;
+  width: 50%;
+  border: 2px solid #ff6f3c;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #ff6f3c;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #e85c2b;
+}
+
+#randomBtn {
+  background: #4caf50;
+}
+
+#randomBtn:hover {
+  background: #3a923e;
+}
+
+/* Highlighted card for Surprise Me */
+.highlight {
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #ffe0b2, #ffcc80);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  display: none; /* Hidden until random recipe shows */
+}
+
+.highlight img {
+  width: 80%;
+  max-width: 400px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+.highlight h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #d35400;
+}
+
+.highlight a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #ff6f3c;
+  color: white;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.highlight a:hover {
+  background: #e85c2b;
+}
+
+.results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff7f0;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.card a {
+  text-decoration: none;
+  color: #ff6f3c;
+  font-weight: bold;
+}
